@@ -2,10 +2,10 @@
 
 <Patch>
 
-	<Operation Class="PatchOperationAdd"> <!--Or another patch type-->
-		<xpath></xpath>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/InventoryStockGroupDef/thingDefs</xpath>
 		<value>
-			<li></li>
+			<li>Kiiro_MixMedicineHerbal</li>
 		</value>
 	</Operation>
 
