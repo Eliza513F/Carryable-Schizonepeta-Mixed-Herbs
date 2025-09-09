@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Patch>
+
+	<Operation Class="PatchOperationAdd"> <!--Or another patch type-->
+		<xpath></xpath>
+		<value>
+			<li></li>
+		</value>
+	</Operation>
+
+</Patch>
