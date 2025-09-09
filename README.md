@@ -1,0 +1,7 @@
+This mod allows colonists to be set to carry around Schizonepeta Mixed Herbs in their inventory, like with other medicine (herbal, industrial, glitterworld, etc), which is very useful if you want them to use this when tending to colonists after fighting.
+
+To use this mod, if you have Rimworld on Steam, go to the Steam workshop page for it (https://steamcommunity.com/sharedfiles/filedetails/?id=3564946943) and click Subscribe, then activate it in a mod manager or in-game. Alternatively, you can download this mod from this GitHub repository, place the mod folder into the Mods folder of Rimworld (See: https://rimworldwiki.com/wiki/Modding_Tutorials/Mod_Folder_Structure#RimWorld_Mod_Folder for default locations), and then activate it in a mod manager or in-game.
+
+Note for Users: Due to limitations with the game's code, other things based on medicine tiers (such as medical tend quality restrictions) cannot be set to have Schizonepeta Mixed Herbs as an option. For this, the best workaround I know of is to set medicine restrictions to Industrial Medicine or worse, and forbid pawns from interacting with any industrial medicine on the map, so that they'll be forced to use the next best thing (Schizonepeta Mixed Herbs).
+
+Disclaimer: Portions of the materials used to create this content/mod are trademarks and/or copyrighted works of Ludeon Studios Inc. All rights reserved by Ludeon. This content/mod is not official and is not endorsed by Ludeon.
